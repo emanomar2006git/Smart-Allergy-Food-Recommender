@@ -1,0 +1,245 @@
+<?xml version="1.0"?>
+
+
+<!DOCTYPE Ontology [
+    <!ENTITY xsd "http://www.w3.org/2001/XMLSchema#" >
+    <!ENTITY xml "http://www.w3.org/XML/1998/namespace" >
+    <!ENTITY rdfs "http://www.w3.org/2000/01/rdf-schema#" >
+    <!ENTITY rdf "http://www.w3.org/1999/02/22-rdf-syntax-ns#" >
+]>
+
+
+<Ontology xmlns="http://www.w3.org/2002/07/owl#"
+     xml:base="http://www.semanticweb.org/t0p/ontologies/2026/11/untitled-ontology-6"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     ontologyIRI="http://www.semanticweb.org/t0p/ontologies/2026/11/untitled-ontology-6">
+    <Prefix name="rdf" IRI="http://www.w3.org/1999/02/22-rdf-syntax-ns#"/>
+    <Prefix name="rdfs" IRI="http://www.w3.org/2000/01/rdf-schema#"/>
+    <Prefix name="xsd" IRI="http://www.w3.org/2001/XMLSchema#"/>
+    <Prefix name="owl" IRI="http://www.w3.org/2002/07/owl#"/>
+    <Declaration>
+        <Class IRI="#Allergen"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Food"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Person"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#cannotEat"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#containsAllergen"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasAllergy"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Cake"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Eggs"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Eman"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Menna"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Milk"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Omllette"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Peanuts"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Rola"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Salad"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#peanutsandwitch"/>
+    </Declaration>
+    <ClassAssertion>
+        <Class IRI="#Food"/>
+        <NamedIndividual IRI="#Cake"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Allergen"/>
+        <NamedIndividual IRI="#Eggs"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Person"/>
+        <NamedIndividual IRI="#Eman"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Person"/>
+        <NamedIndividual IRI="#Menna"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Allergen"/>
+        <NamedIndividual IRI="#Milk"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Food"/>
+        <NamedIndividual IRI="#Omllette"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Allergen"/>
+        <NamedIndividual IRI="#Peanuts"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Person"/>
+        <NamedIndividual IRI="#Rola"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Food"/>
+        <NamedIndividual IRI="#Salad"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Food"/>
+        <NamedIndividual IRI="#peanutsandwitch"/>
+    </ClassAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#containsAllergen"/>
+        <NamedIndividual IRI="#Cake"/>
+        <NamedIndividual IRI="#Milk"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasAllergy"/>
+        <NamedIndividual IRI="#Eman"/>
+        <NamedIndividual IRI="#Eggs"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasAllergy"/>
+        <NamedIndividual IRI="#Menna"/>
+        <NamedIndividual IRI="#Milk"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#containsAllergen"/>
+        <NamedIndividual IRI="#Omllette"/>
+        <NamedIndividual IRI="#Eggs"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasAllergy"/>
+        <NamedIndividual IRI="#Rola"/>
+        <NamedIndividual IRI="#Peanuts"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#containsAllergen"/>
+        <NamedIndividual IRI="#peanutsandwitch"/>
+        <NamedIndividual IRI="#Peanuts"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#cannotEat"/>
+        <Class IRI="#Person"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#containsAllergen"/>
+        <Class IRI="#Food"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasAllergy"/>
+        <Class IRI="#Person"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#cannotEat"/>
+        <Class IRI="#Food"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#containsAllergen"/>
+        <Class IRI="#Allergen"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasAllergy"/>
+        <Class IRI="#Allergen"/>
+    </ObjectPropertyRange>
+    <SubObjectPropertyOf>
+        <ObjectPropertyChain>
+            <ObjectProperty IRI="#hasAllergy"/>
+            <ObjectInverseOf>
+                <ObjectProperty IRI="#containsAllergen"/>
+            </ObjectInverseOf>
+        </ObjectPropertyChain>
+        <ObjectProperty IRI="#cannotEat"/>
+    </SubObjectPropertyOf>
+    <Declaration><Class IRI="#DairyAllergen"/></Declaration>
+    <Declaration><Class IRI="#EggAllergen"/></Declaration>
+    <Declaration><Class IRI="#PeanutAllergen"/></Declaration>
+    <Declaration><Class IRI="#PersonWithAllergy"/></Declaration>
+    <Declaration><Class IRI="#EggAllergicPerson"/></Declaration>
+    <Declaration><Class IRI="#DairyAllergicPerson"/></Declaration>
+    <Declaration><Class IRI="#PeanutAllergicPerson"/></Declaration>
+    <Declaration><Class IRI="#AllergenFreeFood"/></Declaration>
+    <Declaration><Class IRI="#FoodWithAllergen"/></Declaration>
+    <Declaration><Class IRI="#EggContainingFood"/></Declaration>
+    <Declaration><Class IRI="#DairyContainingFood"/></Declaration>
+    <Declaration><Class IRI="#PeanutContainingFood"/></Declaration>
+    <Declaration><Class IRI="#UnsafeFood"/></Declaration>
+    <Declaration><Class IRI="#SafeFoodForEman"/></Declaration>
+    <Declaration><Class IRI="#UnsafeFoodForEman"/></Declaration>
+    <Declaration><Class IRI="#SafeFoodForMenna"/></Declaration>
+    <Declaration><Class IRI="#UnsafeFoodForMenna"/></Declaration>
+    <Declaration><Class IRI="#SafeFoodForRola"/></Declaration>
+    <Declaration><Class IRI="#UnsafeFoodForRola"/></Declaration>
+    <Declaration><ObjectProperty IRI="#isAllergenIn"/></Declaration>
+    <Declaration><ObjectProperty IRI="#isCannotEatBy"/></Declaration>
+    <Declaration><ObjectProperty IRI="#isAllergyOf"/></Declaration>
+    <SubClassOf><Class IRI="#DairyAllergen"/><Class IRI="#Allergen"/></SubClassOf>
+    <SubClassOf><Class IRI="#EggAllergen"/><Class IRI="#Allergen"/></SubClassOf>
+    <SubClassOf><Class IRI="#PeanutAllergen"/><Class IRI="#Allergen"/></SubClassOf>
+    <DisjointClasses><Class IRI="#Food"/><Class IRI="#Allergen"/><Class IRI="#Person"/></DisjointClasses>
+    <DisjointClasses><Class IRI="#DairyAllergen"/><Class IRI="#EggAllergen"/><Class IRI="#PeanutAllergen"/></DisjointClasses>
+    <InverseObjectProperties><ObjectProperty IRI="#containsAllergen"/><ObjectProperty IRI="#isAllergenIn"/></InverseObjectProperties>
+    <InverseObjectProperties><ObjectProperty IRI="#cannotEat"/><ObjectProperty IRI="#isCannotEatBy"/></InverseObjectProperties>
+    <InverseObjectProperties><ObjectProperty IRI="#hasAllergy"/><ObjectProperty IRI="#isAllergyOf"/></InverseObjectProperties>
+    <EquivalentClasses><Class IRI="#PersonWithAllergy"/><ObjectIntersectionOf><Class IRI="#Person"/><ObjectSomeValuesFrom><ObjectProperty IRI="#hasAllergy"/><Class IRI="#Allergen"/></ObjectSomeValuesFrom></ObjectIntersectionOf></EquivalentClasses>
+    <EquivalentClasses><Class IRI="#EggAllergicPerson"/><ObjectIntersectionOf><Class IRI="#Person"/><ObjectSomeValuesFrom><ObjectProperty IRI="#hasAllergy"/><Class IRI="#EggAllergen"/></ObjectSomeValuesFrom></ObjectIntersectionOf></EquivalentClasses>
+    <EquivalentClasses><Class IRI="#DairyAllergicPerson"/><ObjectIntersectionOf><Class IRI="#Person"/><ObjectSomeValuesFrom><ObjectProperty IRI="#hasAllergy"/><Class IRI="#DairyAllergen"/></ObjectSomeValuesFrom></ObjectIntersectionOf></EquivalentClasses>
+    <EquivalentClasses><Class IRI="#PeanutAllergicPerson"/><ObjectIntersectionOf><Class IRI="#Person"/><ObjectSomeValuesFrom><ObjectProperty IRI="#hasAllergy"/><Class IRI="#PeanutAllergen"/></ObjectSomeValuesFrom></ObjectIntersectionOf></EquivalentClasses>
+    <EquivalentClasses><Class IRI="#FoodWithAllergen"/><ObjectIntersectionOf><Class IRI="#Food"/><ObjectSomeValuesFrom><ObjectProperty IRI="#containsAllergen"/><Class IRI="#Allergen"/></ObjectSomeValuesFrom></ObjectIntersectionOf></EquivalentClasses>
+    <EquivalentClasses><Class IRI="#AllergenFreeFood"/><ObjectIntersectionOf><Class IRI="#Food"/><ObjectComplementOf><ObjectSomeValuesFrom><ObjectProperty IRI="#containsAllergen"/><Class IRI="#Allergen"/></ObjectSomeValuesFrom></ObjectComplementOf></ObjectIntersectionOf></EquivalentClasses>
+    <EquivalentClasses><Class IRI="#EggContainingFood"/><ObjectIntersectionOf><Class IRI="#Food"/><ObjectSomeValuesFrom><ObjectProperty IRI="#containsAllergen"/><Class IRI="#EggAllergen"/></ObjectSomeValuesFrom></ObjectIntersectionOf></EquivalentClasses>
+    <EquivalentClasses><Class IRI="#DairyContainingFood"/><ObjectIntersectionOf><Class IRI="#Food"/><ObjectSomeValuesFrom><ObjectProperty IRI="#containsAllergen"/><Class IRI="#DairyAllergen"/></ObjectSomeValuesFrom></ObjectIntersectionOf></EquivalentClasses>
+    <EquivalentClasses><Class IRI="#PeanutContainingFood"/><ObjectIntersectionOf><Class IRI="#Food"/><ObjectSomeValuesFrom><ObjectProperty IRI="#containsAllergen"/><Class IRI="#PeanutAllergen"/></ObjectSomeValuesFrom></ObjectIntersectionOf></EquivalentClasses>
+    <EquivalentClasses><Class IRI="#UnsafeFood"/><ObjectIntersectionOf><Class IRI="#Food"/><ObjectSomeValuesFrom><ObjectProperty IRI="#isCannotEatBy"/><Class IRI="#Person"/></ObjectSomeValuesFrom></ObjectIntersectionOf></EquivalentClasses>
+    <EquivalentClasses><Class IRI="#SafeFoodForEman"/><ObjectIntersectionOf><Class IRI="#Food"/><ObjectAllValuesFrom><ObjectProperty IRI="#containsAllergen"/><ObjectComplementOf><ObjectOneOf><NamedIndividual IRI="#Eggs"/></ObjectOneOf></ObjectComplementOf></ObjectAllValuesFrom></ObjectIntersectionOf></EquivalentClasses>
+    <EquivalentClasses><Class IRI="#UnsafeFoodForEman"/><ObjectIntersectionOf><Class IRI="#Food"/><ObjectHasValue><ObjectProperty IRI="#containsAllergen"/><NamedIndividual IRI="#Eggs"/></ObjectHasValue></ObjectIntersectionOf></EquivalentClasses>
+    <EquivalentClasses><Class IRI="#SafeFoodForMenna"/><ObjectIntersectionOf><Class IRI="#Food"/><ObjectAllValuesFrom><ObjectProperty IRI="#containsAllergen"/><ObjectComplementOf><ObjectOneOf><NamedIndividual IRI="#Milk"/></ObjectOneOf></ObjectComplementOf></ObjectAllValuesFrom></ObjectIntersectionOf></EquivalentClasses>
+    <EquivalentClasses><Class IRI="#UnsafeFoodForMenna"/><ObjectIntersectionOf><Class IRI="#Food"/><ObjectHasValue><ObjectProperty IRI="#containsAllergen"/><NamedIndividual IRI="#Milk"/></ObjectHasValue></ObjectIntersectionOf></EquivalentClasses>
+    <EquivalentClasses><Class IRI="#SafeFoodForRola"/><ObjectIntersectionOf><Class IRI="#Food"/><ObjectAllValuesFrom><ObjectProperty IRI="#containsAllergen"/><ObjectComplementOf><ObjectOneOf><NamedIndividual IRI="#Peanuts"/></ObjectOneOf></ObjectComplementOf></ObjectAllValuesFrom></ObjectIntersectionOf></EquivalentClasses>
+    <EquivalentClasses><Class IRI="#UnsafeFoodForRola"/><ObjectIntersectionOf><Class IRI="#Food"/><ObjectHasValue><ObjectProperty IRI="#containsAllergen"/><NamedIndividual IRI="#Peanuts"/></ObjectHasValue></ObjectIntersectionOf></EquivalentClasses>
+    <ClassAssertion><Class IRI="#DairyAllergen"/><NamedIndividual IRI="#Milk"/></ClassAssertion>
+    <ClassAssertion><Class IRI="#EggAllergen"/><NamedIndividual IRI="#Eggs"/></ClassAssertion>
+    <ClassAssertion><Class IRI="#PeanutAllergen"/><NamedIndividual IRI="#Peanuts"/></ClassAssertion>
+    <ClassAssertion><ObjectAllValuesFrom><ObjectProperty IRI="#containsAllergen"/><ObjectOneOf><NamedIndividual IRI="#Milk"/></ObjectOneOf></ObjectAllValuesFrom><NamedIndividual IRI="#Cake"/></ClassAssertion>
+    <ClassAssertion><ObjectAllValuesFrom><ObjectProperty IRI="#containsAllergen"/><ObjectOneOf><NamedIndividual IRI="#Eggs"/></ObjectOneOf></ObjectAllValuesFrom><NamedIndividual IRI="#Omllette"/></ClassAssertion>
+    <ClassAssertion><ObjectAllValuesFrom><ObjectProperty IRI="#containsAllergen"/><ObjectOneOf><NamedIndividual IRI="#Peanuts"/></ObjectOneOf></ObjectAllValuesFrom><NamedIndividual IRI="#peanutsandwitch"/></ClassAssertion>
+    <ClassAssertion><ObjectAllValuesFrom><ObjectProperty IRI="#containsAllergen"/><Class abbreviatedIRI="owl:Nothing"/></ObjectAllValuesFrom><NamedIndividual IRI="#Salad"/></ClassAssertion>
+    <ClassAssertion><ObjectAllValuesFrom><ObjectProperty IRI="#hasAllergy"/><ObjectOneOf><NamedIndividual IRI="#Eggs"/></ObjectOneOf></ObjectAllValuesFrom><NamedIndividual IRI="#Eman"/></ClassAssertion>
+    <ClassAssertion><ObjectAllValuesFrom><ObjectProperty IRI="#hasAllergy"/><ObjectOneOf><NamedIndividual IRI="#Milk"/></ObjectOneOf></ObjectAllValuesFrom><NamedIndividual IRI="#Menna"/></ClassAssertion>
+    <ClassAssertion><ObjectAllValuesFrom><ObjectProperty IRI="#hasAllergy"/><ObjectOneOf><NamedIndividual IRI="#Peanuts"/></ObjectOneOf></ObjectAllValuesFrom><NamedIndividual IRI="#Rola"/></ClassAssertion>
+    <DifferentIndividuals><NamedIndividual IRI="#Cake"/><NamedIndividual IRI="#Omllette"/><NamedIndividual IRI="#peanutsandwitch"/><NamedIndividual IRI="#Salad"/><NamedIndividual IRI="#Milk"/><NamedIndividual IRI="#Eggs"/><NamedIndividual IRI="#Peanuts"/><NamedIndividual IRI="#Eman"/><NamedIndividual IRI="#Menna"/><NamedIndividual IRI="#Rola"/></DifferentIndividuals>
+    <AnnotationAssertion><AnnotationProperty abbreviatedIRI="rdfs:comment"/><IRI>#Allergen</IRI><Literal>A substance that can trigger an allergic reaction.</Literal></AnnotationAssertion>
+    <AnnotationAssertion><AnnotationProperty abbreviatedIRI="rdfs:comment"/><IRI>#Food</IRI><Literal>A dish or food item that can be recommended or avoided.</Literal></AnnotationAssertion>
+    <AnnotationAssertion><AnnotationProperty abbreviatedIRI="rdfs:comment"/><IRI>#Person</IRI><Literal>A person (user) who may have one or more food allergies.</Literal></AnnotationAssertion>
+    <AnnotationAssertion><AnnotationProperty abbreviatedIRI="rdfs:comment"/><IRI>#cannotEat</IRI><Literal>Inferred: a person cannot eat a food that contains an allergen the person is allergic to (property chain hasAllergy o inverse(containsAllergen)).</Literal></AnnotationAssertion>
+    <AnnotationAssertion><AnnotationProperty abbreviatedIRI="rdfs:comment"/><IRI>#AllergenFreeFood</IRI><Literal>Food that contains no allergen at all (universally safe). Inferred only for foods closed with containsAllergen only Nothing.</Literal></AnnotationAssertion>
+    <AnnotationAssertion><AnnotationProperty abbreviatedIRI="rdfs:comment"/><IRI>#UnsafeFood</IRI><Literal>Food that at least one person cannot eat.</Literal></AnnotationAssertion>
+    <AnnotationAssertion><AnnotationProperty abbreviatedIRI="rdfs:comment"/><IRI>#SafeFoodForEman</IRI><Literal>Recommendation class: food whose allergens are all outside Eman's allergens.</Literal></AnnotationAssertion>
+    <AnnotationAssertion><AnnotationProperty abbreviatedIRI="rdfs:comment"/><IRI>#SafeFoodForMenna</IRI><Literal>Recommendation class: food whose allergens are all outside Menna's allergens.</Literal></AnnotationAssertion>
+    <AnnotationAssertion><AnnotationProperty abbreviatedIRI="rdfs:comment"/><IRI>#SafeFoodForRola</IRI><Literal>Recommendation class: food whose allergens are all outside Rola's allergens.</Literal></AnnotationAssertion>
+</Ontology>
+
+
+
+<!-- Generated by the OWL API (version 3.4.2) http://owlapi.sourceforge.net -->
+
